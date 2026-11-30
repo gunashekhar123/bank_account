@@ -1,0 +1,15 @@
+com\ilp\bank\App.class
+com\ilp\bank\Ui.class
+com\ilp\bank\Step09History.class
+com\ilp\bank\Step10Interest.class
+com\ilp\bank\Checks.class
+com\ilp\bank\Step04ShowBalance.class
+com\ilp\bank\Account.class
+com\ilp\bank\Step02NameBox.class
+com\ilp\bank\Step03CreateAccount.class
+com\ilp\bank\Step07EnoughMoney.class
+com\ilp\bank\WebController.class
+com\ilp\bank\Step05Deposit.class
+com\ilp\bank\Step08ValidAmount.class
+com\ilp\bank\Step01Header.class
+com\ilp\bank\Step06Withdraw.class
